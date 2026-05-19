@@ -18,3 +18,9 @@ private:string x,y;
         }
 };
 
+int main(){
+    abstraksiklas ak;
+    ak.setxy("Yogyakarta","Kampus");
+    ak.display();
+    return 0;
+}
