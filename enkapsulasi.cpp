@@ -24,3 +24,8 @@ int main(){
     cout << lampurumah.getsaklarNo(0) <<endl;
     cout << lampurumah.getsaklarNo(1) <<endl;
     cout << lampurumah.getsaklarNo(2) <<endl;
+    cout << lampurumah.getsaklarNo(3) <<endl;
+ 
+   
+    return 0;
+}
