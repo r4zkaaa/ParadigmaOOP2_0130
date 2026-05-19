@@ -22,4 +22,4 @@ int main(){
     lampurumah.setsaklarNo(3, "lampu dapur");
 
     cout << lampurumah.getsaklarNo(0) <<endl;
- 
+    cout << lampurumah.getsaklarNo(1) <<endl;
