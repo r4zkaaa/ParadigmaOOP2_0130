@@ -20,3 +20,6 @@ int main(){
     lampurumah.setsaklarNo(1, "lampu ruang tamu");
     lampurumah.setsaklarNo(2, "lampu kamar tidur");
     lampurumah.setsaklarNo(3, "lampu dapur");
+
+    cout << lampurumah.getsaklarNo(0) <<endl;
+ 
